@@ -6,4 +6,4 @@ I enjoy making my little idea into reality, and re-inventing wheels for
 3. being ignorant of the fact there has been one already
 
 No productive shit tho. 
-Just happy and chill guy with software toys. 
+Just a happy and chill guy with software toys. 
